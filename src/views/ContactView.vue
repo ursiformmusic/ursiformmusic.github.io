@@ -62,6 +62,20 @@
           </svg>
           SoundCloud
         </a>
+
+        <!-- Bandcamp -->
+        <a
+          href="https://bandcamp.com/ursiform"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="connect-btn"
+          style="--i:4"
+        >
+          <svg class="connect-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/>
+          </svg>
+          Bandcamp
+        </a>
       </div>
 
       <!-- TODO: Add email contact once you want to receive messages -->
